@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>crypto-live-dash</title>
+    <link rel="styleSheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1><i class="fa-brnads fa-bitcoin"></i>CryptoPulse</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search coin (e.g. bitcoin)...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </header>
+
+        <!-- Status Messages -->
+        <div id="statusMessage" class="status-container">
+            <div id="loader" class="loader"></div>
+            <p id="errorMessage" class="error-text hidden">Failed to fetch data. Checking connection...</p>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <main id="cryptoGrid" class="crypto-grid">
+            <!-- JS will inject cards here -->
+        </main>
+
+        <footer>
+            <p>Auto-refreshing every 5 seconds | <span id="lastUpdated">Last updated: --:--:--</span></p>
+        </footer>
+    </div>
+        </header>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
